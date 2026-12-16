@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" baseProfile="tiny" width="88" height="88" viewBox="0 0 88 88">
+  <!-- Symbian-Belle-Stil: glänzende Sprechblasen (Text) + Chrom-Mikrofon (Sprache). SVG Tiny: keine Bögen, keine Filter. -->
+  <defs>
+    <radialGradient id="shadow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd37a"/>
+      <stop offset="0.5" stop-color="#f59a16"/>
+      <stop offset="1" stop-color="#b35f00"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fe3ff"/>
+      <stop offset="0.45" stop-color="#1aa3e0"/>
+      <stop offset="1" stop-color="#075d9e"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="chrome" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5b6166"/>
+      <stop offset="0.4" stop-color="#f4f6f7"/>
+      <stop offset="0.7" stop-color="#b9c0c5"/>
+      <stop offset="1" stop-color="#4d5357"/>
+    </linearGradient>
+    <linearGradient id="grill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a5056"/>
+      <stop offset="1" stop-color="#15181b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Schatten -->
+  <ellipse cx="46" cy="81" rx="34" ry="5" fill="url(#shadow)"/>
+
+  <!-- hintere Blase (orange) -->
+  <path d="M38 6 L72 6 Q84 6 84 18 L84 34 Q84 46 72 46 L70 46 L74 56 L60 46 L38 46 Q26 46 26 34 L26 18 Q26 6 38 6 Z"
+        fill="url(#back)" stroke="#8a4a00" stroke-width="1.5"/>
+  <path d="M38 8 L72 8 Q82 8 82 18 L82 24 Q56 18 28 26 L28 18 Q28 8 38 8 Z" fill="url(#gloss)"/>
+
+  <!-- vordere Blase (blau) -->
+  <path d="M16 24 L52 24 Q64 24 64 36 L64 54 Q64 66 52 66 L30 66 L14 77 L18 66 L16 66 Q4 66 4 54 L4 36 Q4 24 16 24 Z"
+        fill="url(#front)" stroke="#043f6e" stroke-width="1.5"/>
+  <path d="M16 26 L52 26 Q62 26 62 36 L62 42 Q34 36 6 44 L6 36 Q6 26 16 26 Z" fill="url(#gloss)"/>
+  <!-- Textzeilen -->
+  <rect x="13" y="48" width="30" height="4" rx="2" fill="#ffffff" fill-opacity="0.9"/>
+  <rect x="13" y="56" width="20" height="4" rx="2" fill="#ffffff" fill-opacity="0.9"/>
+
+  <!-- Mikrofon (Chrom) -->
+  <path d="M60 56 L60 62 Q60 74 72 74 Q84 74 84 62 L84 56" fill="none" stroke="#3a3f44" stroke-width="5" stroke-linecap="round"/>
+  <path d="M60 56 L60 62 Q60 74 72 74 Q84 74 84 62 L84 56" fill="none" stroke="url(#chrome)" stroke-width="3" stroke-linecap="round"/>
+  <rect x="70" y="73" width="4" height="7" fill="url(#chrome)" stroke="#3a3f44" stroke-width="1"/>
+  <rect x="63" y="79" width="18" height="4" rx="2" fill="url(#chrome)" stroke="#3a3f44" stroke-width="1"/>
+  <rect x="64" y="40" width="16" height="28" rx="8" fill="url(#grill)" stroke="#0c0e10" stroke-width="1.5"/>
+  <g stroke="#6b737a" stroke-width="1">
+    <line x1="66" y1="47" x2="78" y2="47"/><line x1="66" y1="51" x2="78" y2="51"/>
+    <line x1="66" y1="55" x2="78" y2="55"/><line x1="66" y1="59" x2="78" y2="59"/>
+  </g>
+  <rect x="66" y="42" width="5" height="22" rx="2.5" fill="#ffffff" fill-opacity="0.35"/>
+</svg>

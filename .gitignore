@@ -1,0 +1,21 @@
+# Geheimnisse – nie committen
+src/serverkey.h
+server/keys/
+token
+*.token
+.env*
+
+# Laufzeit / Build
+node_modules/
+*.log
+log*.txt
+*.sis
+*.sisx
+*.pkg
+Makefile*
+moc_*.cpp
+qrc_*.cpp
+*.o
+/debug/
+/release/
+*.pro.user*

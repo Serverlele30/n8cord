@@ -1,0 +1,26 @@
+[Unit]
+Description=n8-discord (Discord-Bruecke fuers Nokia N8)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=n8discord
+Group=n8discord
+EnvironmentFile=-/etc/default/n8-discord
+ExecStart=/usr/bin/node /opt/n8/discord/bridge.js
+WorkingDirectory=/opt/n8/discord
+StateDirectory=n8-discord
+StateDirectoryMode=0700
+Restart=always
+RestartSec=5
+# Speicher begrenzen (serverlele hat 1,6 GB)
+MemoryMax=400M
+Environment=NODE_OPTIONS=--max-old-space-size=256
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+ReadWritePaths=/var/lib/n8-discord
+
+[Install]
+WantedBy=multi-user.target

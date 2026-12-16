@@ -1,0 +1,17 @@
+{
+  "name": "n8-discord",
+  "version": "0.4.4",
+  "description": "Brücke zwischen dem Discord-Client auf dem Nokia N8 und Discord (Text + Sprache)",
+  "main": "bridge.js",
+  "private": true,
+  "engines": { "node": ">=22.12" },
+  "dependencies": {
+    "@discordjs/voice": "0.19.2",
+    "@snazzah/davey": "^0.1.1",
+    "opusscript": "^0.1.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6",
+    "tweetnacl": "^1.0.3",
+    "ws": "^8.18.0"
+  }
+}
