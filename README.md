@@ -14,6 +14,7 @@
   <img alt="Plattform" src="https://img.shields.io/badge/Symbian-Belle%20%2F%20Reborn-1a73e8">
   <img alt="Qt" src="https://img.shields.io/badge/Qt-4.7.4%20%C2%B7%20QtQuick%201.1-41cd52">
   <img alt="Node" src="https://img.shields.io/badge/Node.js-%E2%89%A5%2022.12-339933">
+  <img alt="Lizenz" src="https://img.shields.io/badge/Lizenz-GPL--3.0-blue">
 </p>
 
 <p align="center">
@@ -41,6 +42,7 @@
 - [Fehlersuche](#fehlersuche)
 - [Sicherheit und Risiko](#sicherheit-und-risiko)
 - [Verwendete Bausteine](#verwendete-bausteine)
+- [Lizenz](#lizenz)
 
 ## Was N8Cord kann
 
@@ -174,3 +176,11 @@ Hat der Anbieter eine eigene Firewall (z. B. netcup SCP), müssen die ausgehende
 | [Twemoji](https://github.com/jdecked/twemoji) | Emoji-Grafiken (zur Laufzeit geladen) | CC-BY 4.0 |
 
 Ausführliche Anleitung, Änderungen je Version und Testnotizen: **[LIESMICH.md](LIESMICH.md)**.
+
+## Lizenz
+
+N8Cord (App und Brücke) steht unter der **[GNU General Public License v3.0](LICENSE)**.
+Du darfst den Code nutzen, ändern und weitergeben. Wer eine veränderte Version weitergibt, muss deren Quellcode ebenfalls unter der GPL-3.0 offenlegen.
+Die verwendeten Bausteine behalten ihre eigenen Lizenzen (siehe Tabelle oben).
+
+© 2026 Serverlele30
