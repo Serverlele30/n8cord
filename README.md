@@ -21,6 +21,10 @@
   <br><sub>Testansicht mit einem Test-Server: Direkt · Kanäle · Chat · Sprachkanal · Mehr</sub>
 </p>
 
+> [!IMPORTANT]
+> **Inoffizielles Hobby-Projekt.** N8Cord hat nichts mit Discord Inc. zu tun. Es ist weder offiziell noch von Discord unterstützt, geprüft oder empfohlen.
+> Der Name „Discord“ wird nur verwendet, damit klar ist, mit welchem Dienst die App spricht. „Discord“ und das Discord-Logo sind Marken von Discord Inc.
+
 ---
 
 ## Inhalt
@@ -155,7 +159,7 @@ Hat der Anbieter eine eigene Firewall (z. B. netcup SCP), müssen die ausgehende
 
 - `server/keys/`, `src/serverkey.h`, das Discord-Token und Logs gehören nie ins Repo.
 - Discord erlaubt inoffizielle Clients mit Benutzerkonten nicht. Sperren sind selten, aber möglich. Die Brücke verhält sich wie ein normaler Browser-Client (kein Massen-Abruf, keine Automatik). Wer sicher gehen will, nimmt ein Zweitkonto.
-- N8Cord steht in keiner Verbindung zu Discord Inc. „Discord“ ist eine Marke von Discord Inc.
+- N8Cord ist ein privates, inoffizielles Projekt und steht in keiner Verbindung zu Discord Inc. Es ist nicht offiziell und wird von Discord weder unterstützt noch geprüft. Der Name „Discord“ dient nur dazu, verständlich zu machen, wofür die App da ist. „Discord“ ist eine Marke von Discord Inc.
 
 ## Verwendete Bausteine
 
